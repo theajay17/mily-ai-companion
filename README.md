@@ -1,11 +1,11 @@
-<p align="center"><img src="assets/banner.svg" alt="Mily — Your AI close friend — chat, voice calls & memories" width="100%"/></p>
+<p align="center"><img src="assets/banner.svg" alt="Mily: your close friend — AI companion — chat, real-time voice calls & memories" width="100%"/></p>
 <p align="center"><a href="https://play.google.com/store/apps/details?id=com.chutki.ai"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="72"/></a></p>
 <p align="center"><img src="https://img.shields.io/badge/status-live_on_Google_Play-22c55e?style=flat-square" alt="status"/> <img src="https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/> <img src="https://img.shields.io/badge/source-private-555?style=flat-square&logo=github" alt="source private"/> <img src="https://img.shields.io/badge/by-AJAY_LABs-111?style=flat-square" alt="AJAY LABs"/></p>
 ---
 
 ## ✨ Overview
 
-Mily (formerly **Chutki**) is an AI companion that talks like a close friend — in Hindi, English or Hinglish. Users can chat, send voice notes, and **call Mily in real time**: a low-latency, full-duplex voice conversation where you can interrupt her mid-sentence, just like a real phone call. Mily remembers what matters to you across chats and calls.
+Mily is an AI companion that talks like a close friend — in Hindi, English or Hinglish. Users can chat, send voice notes, and **call Mily in real time**: a low-latency, full-duplex voice conversation where you can interrupt her mid-sentence, just like a real phone call. Mily remembers what matters to you across chats and calls.
 
 ## 🚀 Features
 
@@ -31,13 +31,13 @@ Mily (formerly **Chutki**) is an AI companion that talks like a close friend —
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="https://play-lh.googleusercontent.com/p9YBoRvX1rjZ34TC-oajy4WaJaHTOF2aQKxPsNnLJ9UNPHrbHM5pVmEnkSXx3-As71XhteyXzmrE92B6GPs=w400" width="200" alt="Mily screenshot 1"/>
-  <img src="https://play-lh.googleusercontent.com/-ZQqf7oqh14fe6G4Mx8keviz9szmC0BgXhOonvKvTYb090WAZwjyGaKDbir3swIUH2mELHrzUvn2hLsDHmqJ=w400" width="200" alt="Mily screenshot 2"/>
-  <img src="https://play-lh.googleusercontent.com/Av_SaCVdPoZlOvImEMB4eQndsl_0KRaATxRoFhBQWYYKcbIY8drsbsZ8ze8FK2k9D9LSk-bCjGSFUDsfyBywoA=w400" width="200" alt="Mily screenshot 3"/>
+  <img src="https://play-lh.googleusercontent.com/p9YBoRvX1rjZ34TC-oajy4WaJaHTOF2aQKxPsNnLJ9UNPHrbHM5pVmEnkSXx3-As71XhteyXzmrE92B6GPs=w400" width="200" alt="Mily: your close friend screenshot 1"/>
+  <img src="https://play-lh.googleusercontent.com/-ZQqf7oqh14fe6G4Mx8keviz9szmC0BgXhOonvKvTYb090WAZwjyGaKDbir3swIUH2mELHrzUvn2hLsDHmqJ=w400" width="200" alt="Mily: your close friend screenshot 2"/>
+  <img src="https://play-lh.googleusercontent.com/Av_SaCVdPoZlOvImEMB4eQndsl_0KRaATxRoFhBQWYYKcbIY8drsbsZ8ze8FK2k9D9LSk-bCjGSFUDsfyBywoA=w400" width="200" alt="Mily: your close friend screenshot 3"/>
   <br/>
-  <img src="https://play-lh.googleusercontent.com/2y1GW0kPg7VX8Iz_noQuZVD0BkkMoOfo0v34MSAzX99eQ-xLlgRsdVxn9af8kdQAYrB4cTdwWKY6DtcArKLPOw=w400" width="200" alt="Mily screenshot 4"/>
-  <img src="https://play-lh.googleusercontent.com/W2XHolnVhkQebyh97nG41aS7kwdQpPl3HUvBeX6YhMQXPJosmsVhVNZq38VPZkA-kYAGkusgtUq_qhxAVhJovw=w400" width="200" alt="Mily screenshot 5"/>
-  <img src="https://play-lh.googleusercontent.com/HB-74vSL_J4n5JZx7APfunZ6FPik4xrRPWqXduQ28rhYYl2EEYO9vukgFVcDPea4SJ3B9Q_w4wSu6C32l4zbVw=w400" width="200" alt="Mily screenshot 6"/>
+  <img src="https://play-lh.googleusercontent.com/2y1GW0kPg7VX8Iz_noQuZVD0BkkMoOfo0v34MSAzX99eQ-xLlgRsdVxn9af8kdQAYrB4cTdwWKY6DtcArKLPOw=w400" width="200" alt="Mily: your close friend screenshot 4"/>
+  <img src="https://play-lh.googleusercontent.com/W2XHolnVhkQebyh97nG41aS7kwdQpPl3HUvBeX6YhMQXPJosmsVhVNZq38VPZkA-kYAGkusgtUq_qhxAVhJovw=w400" width="200" alt="Mily: your close friend screenshot 5"/>
+  <img src="https://play-lh.googleusercontent.com/HB-74vSL_J4n5JZx7APfunZ6FPik4xrRPWqXduQ28rhYYl2EEYO9vukgFVcDPea4SJ3B9Q_w4wSu6C32l4zbVw=w400" width="200" alt="Mily: your close friend screenshot 6"/>
 </p>
 
 ## 🧱 Tech stack
@@ -57,7 +57,7 @@ Mily (formerly **Chutki**) is an AI companion that talks like a close friend —
 
 ## 🏗️ Architecture
 
-<p align="center"><img src="assets/architecture.svg" alt="Mily architecture diagram" width="100%"/></p>
+<p align="center"><img src="assets/architecture.svg" alt="Mily: your close friend architecture diagram" width="100%"/></p>
 
 ## 🔍 Engineering highlights
 
